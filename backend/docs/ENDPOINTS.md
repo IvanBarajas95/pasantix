@@ -94,6 +94,27 @@ Cuerpo: `{ "nit": "900123456-1", "razon_social": "...", "sector": "...", "correo
 
 Cuerpo: `{ "nombres": "Mateo", "apellidos": "Ríos Cárdenas", "documento": "1012345678", "correo": "...", "telefono": "3015556677", "programa": "...", "ficha": "3336169", "ciudad": "Bogotá" }`
 
+## 6. Estadísticas (GA8)
+| Método | Endpoint | Token / Rol | Descripción |
+|---|---|---|---|
+| GET | `/estadisticas` | ADMIN, EMPRESA | ADMIN: indicadores de todo el sistema (`alcance: SISTEMA`, incluye `totales`) · EMPRESA: solo sus ofertas (`alcance: EMPRESA`) |
+
+Respuesta (ADMIN):
+```json
+{ "exito": true, "datos": {
+  "ofertas": { "total": 6, "abiertas": 5, "cerradas": 1, "cupos": 10 },
+  "postulaciones": { "total": 5, "pendientes": 3, "aceptadas": 1, "rechazadas": 1 },
+  "porModalidad": [{ "modalidad": "PRESENCIAL", "cantidad": 3 }],
+  "porArea": [{ "area": "Desarrollo de software", "cantidad": 2 }],
+  "totales": { "empresas": 3, "aprendices": 4, "usuarios": 3 },
+  "tasaAceptacion": 20, "alcance": "SISTEMA" } }
+```
+
+## 7. Salud del sistema (GA8)
+| Método | Endpoint | Token | Descripción | Respuestas |
+|---|---|---|---|---|
+| GET | `/salud` | No | Estado de la API y de la base de datos, versión y tiempo activo | 200, 503 |
+
 ## Códigos HTTP usados
 | Código | Significado |
 |---|---|
@@ -104,4 +125,6 @@ Cuerpo: `{ "nombres": "Mateo", "apellidos": "Ríos Cárdenas", "documento": "101
 | 403 | El rol no tiene permiso |
 | 404 | Recurso o ruta no encontrada |
 | 409 | Registro duplicado |
+| 429 | Demasiados intentos de inicio de sesión (límite por IP cada 15 min) |
+| 503 | Base de datos sin conexión (`/salud`) |
 | 500 | Error interno |
