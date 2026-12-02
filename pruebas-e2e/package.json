@@ -1,0 +1,16 @@
+{
+  "name": "pasantix-pruebas-e2e",
+  "version": "1.0.0",
+  "description": "Pruebas de sistema (E2E), accesibilidad y seguridad de Pasantix con Playwright - GA9",
+  "scripts": {
+    "test": "playwright test",
+    "reporte": "playwright show-report reporte-html",
+    "test:movil": "playwright test --project=movil-pixel7"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.63.0"
+  }
+}

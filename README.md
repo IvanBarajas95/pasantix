@@ -32,6 +32,8 @@ Pasantix es una solución tecnológica diseñada para cerrar la brecha entre est
 | `movil/` | Java 8, Android SDK 21-34 | App Android del aprendiz (consume la misma API) | GA8 AA2-EV02 |
 | `backend/pruebas/` | node:test + Supertest | 51 pruebas: unitarias, por módulo e integración | GA8 AA1-EV01/EV02 |
 | `frontend/src/pruebas/` | Vitest + Testing Library | 14 pruebas de componentes y lógica | GA8 AA1-EV01/EV02 |
+| `pruebas-e2e/` | Playwright Test + axe-core | 33 pruebas de sistema: escritorio, celular (Pixel 7), accesibilidad y seguridad de la API | GA9 AA1-EV01, AA2-EV01 |
+| `pruebas-rendimiento/` | Grafana k6 | Prueba de carga (50 usuarios) y de estrés (150 usuarios) | GA9 AA1-EV01, AA2-EV01 |
 
 ## Modelo de datos
 
@@ -102,6 +104,31 @@ Usuarios de prueba (contraseña `Pasantix2026*`):
 | ADMIN | admin@pasantix.co |
 | EMPRESA | talento@andinasti.co |
 | APRENDIZ | laura.gomez@soy.sena.edu.co |
+
+## Pruebas de sistema y rendimiento (GA9)
+
+```bash
+# Requiere MySQL/MariaDB encendido (usuario root sin contraseña o variables DB_*)
+cd frontend && npm install && npm run build && cd ..
+cd backend && npm install && cd ..
+cd pruebas-e2e
+npm install
+npx playwright install chromium
+npx playwright test          # crea la base pasantix_pruebas, levanta la API en el puerto 3001 y ejecuta los casos
+npx playwright show-report reporte-html
+```
+
+Los casos CP-030, CP-031 y CP-033 están marcados con `test.fail()` porque documentan los defectos abiertos
+DEF-001, DEF-002 y DEF-003 (aparecen como "falla esperada"). Cuando se corrija un defecto, se quita el `test.fail()`
+y el caso debe pasar.
+
+Rendimiento (con la API encendida; por defecto usa http://localhost:3000, otro puerto con `-e URL=http://localhost:3001`):
+
+```bash
+cd pruebas-rendimiento
+k6 run carga-ofertas.js
+k6 run estres-estadisticas.js
+```
 
 ## Documentación adicional
 
