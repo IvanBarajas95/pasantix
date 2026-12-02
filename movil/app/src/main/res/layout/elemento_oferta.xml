@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tarjeta de una oferta en la lista (usada por OfertaAdaptador) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:background="@drawable/panel" android:orientation="vertical" android:padding="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <TextView android:id="@+id/texto_logo" android:layout_width="38dp" android:layout_height="38dp" android:background="@drawable/logo_empresa"
+            android:gravity="center" android:textColor="@color/cian" android:textStyle="bold" />
+        <TextView android:id="@+id/texto_empresa" style="@style/TextoTenue" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginLeft="10dp" android:textSize="13sp" />
+        <TextView style="@style/Insignia" android:background="@drawable/insignia_aceptada" android:text="Abierta" />
+    </LinearLayout>
+    <TextView android:id="@+id/texto_titulo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+        android:textColor="@color/texto" android:textSize="17sp" android:textStyle="bold" />
+    <TextView android:id="@+id/texto_detalle" style="@style/TextoTenue" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp" android:textSize="13sp" />
+    <TextView android:id="@+id/texto_cierre" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+        android:textColor="@color/oro" android:textSize="12sp" />
+</LinearLayout>

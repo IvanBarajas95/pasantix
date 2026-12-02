@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Detalle de la oferta y postulación (DetalleOfertaActivity) -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <Button android:id="@+id/boton_volver" style="@style/BotonContorno" android:text="@string/volver" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:background="@drawable/panel" android:orientation="vertical" android:padding="18dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                <TextView android:id="@+id/texto_logo" android:layout_width="44dp" android:layout_height="44dp" android:background="@drawable/logo_empresa"
+                    android:gravity="center" android:textColor="@color/cian" android:textSize="16sp" android:textStyle="bold" />
+                <TextView android:id="@+id/texto_empresa" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginLeft="12dp" android:textColor="@color/tenue" android:textSize="14sp" />
+            </LinearLayout>
+            <TextView android:id="@+id/texto_titulo" style="@style/Titulo" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:textSize="22sp" />
+            <TextView android:id="@+id/texto_descripcion" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:layout_marginBottom="10dp" android:lineSpacingExtra="3dp" android:textColor="@color/texto" android:textSize="15sp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                <TextView style="@style/TextoTenue" android:layout_width="110dp" android:layout_height="wrap_content" android:text="@string/area" />
+                <TextView android:id="@+id/texto_area" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="@color/texto" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                <TextView style="@style/TextoTenue" android:layout_width="110dp" android:layout_height="wrap_content" android:text="@string/modalidad" />
+                <TextView android:id="@+id/texto_modalidad" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="@color/texto" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                <TextView style="@style/TextoTenue" android:layout_width="110dp" android:layout_height="wrap_content" android:text="@string/cupos" />
+                <TextView android:id="@+id/texto_cupos" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="@color/texto" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                <TextView style="@style/TextoTenue" android:layout_width="110dp" android:layout_height="wrap_content" android:text="@string/ciudad" />
+                <TextView android:id="@+id/texto_ciudad" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="@color/texto" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingTop="6dp" android:paddingBottom="6dp">
+                <TextView style="@style/TextoTenue" android:layout_width="110dp" android:layout_height="wrap_content" android:text="@string/cierre" />
+                <TextView android:id="@+id/texto_cierre" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="@color/texto" />
+            </LinearLayout>
+            <EditText android:id="@+id/campo_comentario" style="@style/Campo" android:layout_marginTop="16dp" android:gravity="top"
+                android:hint="@string/comentario" android:inputType="textMultiLine|textCapSentences" android:maxLength="255" android:minLines="3" />
+            <Button android:id="@+id/boton_postularse" style="@style/BotonOro" android:layout_marginTop="18dp" android:text="@string/postularse" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

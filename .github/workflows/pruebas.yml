@@ -1,0 +1,30 @@
+# Integración continua: ejecuta las pruebas en cada push o pull request.
+name: Pruebas Pasantix
+on: [push, pull_request]
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
+        ports: ["3306:3306"]
+        options: --health-cmd="mysqladmin ping" --health-interval=10s --health-retries=10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Pruebas del backend (unitarias + módulos + integración)
+        working-directory: backend
+        run: |
+          npm ci
+          npm test
+      - name: Pruebas del frontend (Vitest)
+        working-directory: frontend
+        run: |
+          npm ci
+          npm test
+          npm run build

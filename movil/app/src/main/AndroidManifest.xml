@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Manifiesto de Pasantix Móvil.
+  - INTERNET: para consumir la API REST.
+  - usesCleartextTraffic: permite HTTP en la red local (API en el computador).
+  El "namespace" (co.edu.sena.pasantix.movil) se define en app/build.gradle.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="false"
+        android:theme="@style/TemaPasantix"
+        android:usesCleartextTraffic="true">
+
+        <activity android:name=".ui.BienvenidaActivity" android:exported="true" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.IniciarSesionActivity" android:exported="false" android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.RegistroActivity" android:exported="false" android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.OfertasActivity" android:exported="false" android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateHidden" />
+        <activity android:name=".ui.DetalleOfertaActivity" android:exported="false" android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity android:name=".ui.MisPostulacionesActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".ui.ConfiguracionActivity" android:exported="false" android:screenOrientation="portrait" />
+    </application>
+</manifest>

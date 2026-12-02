@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Registro de aprendiz "Soy pasante" (RegistroActivity) -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/panel" android:orientation="vertical" android:padding="20dp">
+            <TextView style="@style/Titulo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/registro_titulo" />
+            <TextView android:id="@+id/texto_error" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:background="@drawable/error" android:padding="10dp"
+                android:textColor="#FFD6D6" android:visibility="gone" />
+
+
+            <TextView style="@style/Etiqueta" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/nombres" />
+            <EditText android:id="@+id/campo_nombres" style="@style/Campo" android:inputType="textPersonName|textCapWords" android:hint="@string/nombres" />
+            <TextView style="@style/Etiqueta" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/apellidos" />
+            <EditText android:id="@+id/campo_apellidos" style="@style/Campo" android:inputType="textPersonName|textCapWords" android:hint="@string/apellidos" />
+            <TextView style="@style/Etiqueta" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/documento" />
+            <EditText android:id="@+id/campo_documento" style="@style/Campo" android:inputType="number" android:hint="@string/documento" />
+            <TextView style="@style/Etiqueta" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/programa" />
+            <EditText android:id="@+id/campo_programa" style="@style/Campo" android:inputType="textCapSentences" android:hint="@string/programa" />
+            <TextView style="@style/Etiqueta" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ciudad" />
+            <EditText android:id="@+id/campo_ciudad" style="@style/Campo" android:inputType="textCapWords" android:hint="@string/ciudad" />
+            <TextView style="@style/Etiqueta" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/correo" />
+            <EditText android:id="@+id/campo_correo" style="@style/Campo" android:inputType="textEmailAddress" android:hint="@string/correo" />
+            <TextView style="@style/Etiqueta" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/contrasena" />
+            <EditText android:id="@+id/campo_clave" style="@style/Campo" android:inputType="textPassword" android:hint="@string/contrasena" />
+            <Button android:id="@+id/boton_registrar" style="@style/BotonOro" android:layout_marginTop="22dp" android:text="@string/crear_cuenta" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

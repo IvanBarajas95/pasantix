@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pasantix</string>
+    <string name="eslogan">Conectando aprendices con oportunidades reales</string>
+    <string name="bienvenida_texto">¿Ya agotaste tu contrato de aprendizaje? Encuentra empresas que reciben aprendices en pasantía para tu etapa productiva.</string>
+    <string name="iniciar_sesion">Iniciar sesión</string>
+    <string name="registrarse">Registrarse</string>
+    <string name="configuracion">Configuración del servidor</string>
+    <string name="modo_demo_activo">Modo demostración activo (sin servidor)</string>
+    <string name="modo_api_activo">Conectado a la API: %1$s</string>
+    <string name="correo">Correo electrónico</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="ingresar">Ingresar</string>
+    <string name="ingresando">Ingresando…</string>
+    <string name="sin_cuenta">¿Aún no tienes cuenta? Regístrate</string>
+    <string name="usuario_prueba">Usuario de prueba: laura.gomez@soy.sena.edu.co · Pasantix2026*</string>
+    <string name="solo_aprendices">La app móvil es para aprendices. Las empresas usan la versión web.</string>
+    <string name="registro_titulo">Registro de aprendiz</string>
+    <string name="nombres">Nombres</string>
+    <string name="apellidos">Apellidos</string>
+    <string name="documento">Documento</string>
+    <string name="programa">Programa de formación</string>
+    <string name="ciudad">Ciudad</string>
+    <string name="crear_cuenta">Crear cuenta</string>
+    <string name="registro_exitoso">Cuenta creada. Ya puedes iniciar sesión.</string>
+    <string name="saludo">Hola, %1$s 👋</string>
+    <string name="ofertas_titulo">Oportunidades de pasantía</string>
+    <string name="buscar">Buscar por cargo, área o empresa</string>
+    <string name="mis_postulaciones">Mis postulaciones</string>
+    <string name="salir">Salir</string>
+    <string name="cargando">Cargando…</string>
+    <string name="sin_ofertas">No hay ofertas que coincidan con la búsqueda.</string>
+    <string name="total_ofertas">%1$d ofertas abiertas</string>
+    <string name="cierra_el">Cierra el %1$s</string>
+    <string name="volver">‹ Volver</string>
+    <string name="area">Área</string>
+    <string name="modalidad">Modalidad</string>
+    <string name="cupos">Cupos</string>
+    <string name="cierre">Cierre</string>
+    <string name="comentario">Cuéntale a la empresa por qué te interesa (opcional)</string>
+    <string name="postularse">Aplicar ahora</string>
+    <string name="ya_postulado">Ya te postulaste ✓</string>
+    <string name="postulacion_exitosa">¡Postulación enviada! Revisa su estado en Mis postulaciones.</string>
+    <string name="comentario_largo">Máximo 255 caracteres.</string>
+    <string name="postulado_el">Postulado el %1$s</string>
+    <string name="sin_postulaciones">Aún no te has postulado a ninguna oferta.</string>
+    <string name="ayuda_retirar">Mantén presionada una postulación pendiente para retirarla.</string>
+    <string name="solo_pendientes">Solo puedes retirar postulaciones pendientes.</string>
+    <string name="retirar_titulo">Retirar postulación</string>
+    <string name="retirar_mensaje">¿Deseas retirar tu postulación a \"%1$s\"?</string>
+    <string name="retirar">Retirar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="postulacion_retirada">Postulación retirada.</string>
+    <string name="modo_demo">Modo demostración (datos de ejemplo, sin servidor)</string>
+    <string name="url_api">Dirección de la API</string>
+    <string name="ayuda_url">Emulador: http://10.0.2.2:3000/api\nCelular: http://IP-de-tu-PC:3000/api (misma red Wi-Fi)</string>
+    <string name="guardar">Guardar</string>
+    <string name="url_invalida">Escribe una dirección como http://192.168.1.10:3000/api</string>
+    <string name="configuracion_guardada">Configuración guardada. Inicia sesión de nuevo.</string>
+    <string name="creditos">Iván Antonio Ovalle Barajas · ADSO 3336169 · SENA</string>
+    <string-array name="modalidades">
+        <item>Todas las modalidades</item>
+        <item>Presencial</item>
+        <item>Remota</item>
+        <item>Híbrida</item>
+    </string-array>
+</resources>

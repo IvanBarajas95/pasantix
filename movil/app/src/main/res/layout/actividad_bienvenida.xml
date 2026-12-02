@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pantalla de bienvenida (BienvenidaActivity) -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_horizontal" android:padding="28dp">
+        <ImageView android:layout_width="280dp" android:layout_height="110dp" android:layout_marginTop="36dp"
+            android:src="@drawable/logo_pasantix" android:scaleType="fitCenter" android:contentDescription="@string/app_name" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+            android:text="@string/eslogan" android:textColor="@color/cian" android:textSize="14sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp"
+            android:gravity="center" android:text="@string/bienvenida_texto" android:textColor="@color/texto"
+            android:textSize="16sp" android:lineSpacingExtra="4dp" />
+        <Button android:id="@+id/boton_iniciar_sesion" style="@style/BotonOro" android:layout_marginTop="40dp"
+            android:text="@string/iniciar_sesion" />
+        <Button android:id="@+id/boton_registrarse" style="@style/BotonCian" android:layout_marginTop="14dp"
+            android:text="@string/registrarse" />
+        <TextView android:id="@+id/enlace_configuracion" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:padding="8dp" android:text="@string/configuracion"
+            android:textColor="@color/cian" android:textSize="14sp" />
+        <TextView android:id="@+id/texto_modo" style="@style/TextoTenue" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:gravity="center" android:textSize="12sp" />
+        <TextView style="@style/TextoTenue" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="@string/creditos" android:textSize="11sp" />
+    </LinearLayout>
+</ScrollView>

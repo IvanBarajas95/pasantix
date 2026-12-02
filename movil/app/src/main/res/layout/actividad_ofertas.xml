@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lista de ofertas abiertas con búsqueda y filtro (OfertasActivity) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#CC040C26"
+        android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="16dp" android:paddingRight="12dp"
+        android:paddingTop="10dp" android:paddingBottom="10dp">
+        <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@mipmap/ic_launcher" android:contentDescription="@string/app_name" />
+        <TextView android:id="@+id/texto_saludo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:layout_marginLeft="10dp" android:textColor="@color/texto" android:textSize="17sp" android:textStyle="bold" />
+        <Button android:id="@+id/boton_salir" style="@style/BotonContorno" android:text="@string/salir" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+        android:paddingLeft="16dp" android:paddingRight="16dp" android:paddingTop="14dp">
+        <TextView style="@style/Titulo" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/ofertas_titulo" android:textSize="20sp" />
+        <EditText android:id="@+id/campo_buscar" style="@style/Campo" android:layout_marginTop="12dp"
+            android:hint="@string/buscar" android:inputType="text" android:imeOptions="actionSearch" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <Spinner android:id="@+id/selector_modalidad" android:layout_width="0dp" android:layout_height="44dp"
+                android:layout_weight="1" android:background="@drawable/campo" android:paddingLeft="8dp" />
+            <Button android:id="@+id/boton_mis_postulaciones" style="@style/BotonContorno" android:layout_marginLeft="10dp"
+                android:text="@string/mis_postulaciones" />
+        </LinearLayout>
+        <TextView android:id="@+id/texto_estado_lista" style="@style/TextoTenue" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="10dp" android:textSize="13sp" />
+    </LinearLayout>
+    <ListView android:id="@+id/lista_ofertas" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:clipToPadding="false" android:divider="@android:color/transparent" android:dividerHeight="12dp"
+        android:padding="16dp" android:scrollbarStyle="outsideOverlay" />
+</LinearLayout>

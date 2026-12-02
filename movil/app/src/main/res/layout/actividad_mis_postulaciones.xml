@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mis postulaciones (MisPostulacionesActivity) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp">
+    <Button android:id="@+id/boton_volver" style="@style/BotonContorno" android:text="@string/volver" />
+    <TextView style="@style/Titulo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+        android:text="@string/mis_postulaciones" android:textSize="22sp" />
+    <TextView android:id="@+id/texto_estado_lista" style="@style/TextoTenue" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp" android:layout_marginBottom="10dp" android:text="@string/cargando" android:textSize="13sp" />
+    <ListView android:id="@+id/lista_postulaciones" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:divider="@android:color/transparent" android:dividerHeight="10dp" />
+</LinearLayout>

@@ -1,0 +1,35 @@
+// Módulo "app" de Pasantix Móvil
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'co.edu.sena.pasantix.movil'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'co.edu.sena.pasantix.movil'
+        minSdk 21          // Android 5.0 o superior
+        targetSdk 34       // Android 14
+        versionCode 1
+        versionName '1.0.0'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // La app no usa librerías externas: solo el SDK de Android (org.json y HttpURLConnection).
+    testImplementation 'junit:junit:4.13.2'
+    // org.json real para ejecutar en la JVM la prueba de integración con la API.
+    testImplementation 'org.json:json:20240303'
+}

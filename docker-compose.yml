@@ -1,0 +1,38 @@
+# ==============================================================
+# Despliegue con Docker (opcional): MySQL 8 + Pasantix
+# Uso: docker compose up -d   ->  http://localhost:3000
+# ==============================================================
+services:
+  basedatos:
+    image: mysql:8.0
+    environment:
+      MYSQL_ALLOW_EMPTY_PASSWORD: "no"
+      MYSQL_ROOT_PASSWORD: ${DB_CONTRASENA:-Pasantix2026*}
+    volumes:
+      - ./database/pasantix.sql:/docker-entrypoint-initdb.d/01_pasantix.sql:ro
+      - datos_mysql:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      retries: 10
+
+  aplicacion:
+    build: .
+    depends_on:
+      basedatos:
+        condition: service_healthy
+    environment:
+      PUERTO: 3000
+      DB_HOST: basedatos
+      DB_PUERTO: 3306
+      DB_USUARIO: root
+      DB_CONTRASENA: ${DB_CONTRASENA:-Pasantix2026*}
+      DB_NOMBRE: pasantix
+      JWT_SECRETO: ${JWT_SECRETO:-cambia_esta_clave_en_produccion}
+      JWT_EXPIRA: 2h
+      CORS_ORIGENES: http://localhost:3000
+    ports:
+      - "3000:3000"
+
+volumes:
+  datos_mysql:

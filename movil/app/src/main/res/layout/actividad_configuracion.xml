@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Configuración del origen de datos (ConfiguracionActivity) -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <Button android:id="@+id/boton_volver" style="@style/BotonContorno" android:text="@string/volver" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:background="@drawable/panel" android:orientation="vertical" android:padding="20dp">
+            <TextView style="@style/Titulo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/configuracion" android:textSize="20sp" />
+            <Switch android:id="@+id/interruptor_demo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp"
+                android:text="@string/modo_demo" android:textColor="@color/texto" android:textSize="15sp" />
+            <TextView style="@style/Etiqueta" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="@string/url_api" />
+            <EditText android:id="@+id/campo_url" style="@style/Campo" android:inputType="textUri" />
+            <TextView style="@style/TextoTenue" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                android:text="@string/ayuda_url" android:textSize="12sp" />
+            <Button android:id="@+id/boton_guardar" style="@style/BotonOro" android:layout_marginTop="22dp" android:text="@string/guardar" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,15 @@
+{
+  "name": "pasantix",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Pasantix: plataforma que conecta aprendices que agotaron su contrato de aprendizaje con empresas que ofrecen pasantías.",
+  "author": "Iván Antonio Ovalle Barajas",
+  "license": "MIT",
+  "scripts": {
+    "instalar": "npm install --prefix backend && npm install --prefix frontend",
+    "db:init": "npm run db:init --prefix backend",
+    "construir": "npm run build --prefix frontend",
+    "iniciar": "npm run construir && npm start --prefix backend",
+    "probar": "npm test --prefix backend && npm test --prefix frontend"
+  }
+}

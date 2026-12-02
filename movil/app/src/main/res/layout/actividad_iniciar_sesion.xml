@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Inicio de sesión (IniciarSesionActivity) -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <ImageView android:layout_width="220dp" android:layout_height="86dp" android:layout_gravity="center_horizontal"
+            android:layout_marginTop="24dp" android:src="@drawable/logo_pasantix" android:contentDescription="@string/app_name" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp"
+            android:background="@drawable/panel" android:orientation="vertical" android:padding="20dp">
+            <TextView style="@style/Titulo" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/iniciar_sesion" />
+            <TextView android:id="@+id/texto_error" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:background="@drawable/error" android:padding="10dp"
+                android:textColor="#FFD6D6" android:visibility="gone" />
+            <TextView style="@style/Etiqueta" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/correo" />
+            <EditText android:id="@+id/campo_correo" style="@style/Campo" android:hint="tu@correo.com"
+                android:inputType="textEmailAddress" />
+            <TextView style="@style/Etiqueta" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/contrasena" />
+            <EditText android:id="@+id/campo_clave" style="@style/Campo" android:hint="@string/contrasena" android:inputType="textPassword" />
+            <Button android:id="@+id/boton_ingresar" style="@style/BotonOro" android:layout_marginTop="22dp" android:text="@string/ingresar" />
+            <TextView android:id="@+id/enlace_registro" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:gravity="center" android:padding="6dp"
+                android:text="@string/sin_cuenta" android:textColor="@color/cian" />
+        </LinearLayout>
+        <TextView style="@style/TextoTenue" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:gravity="center" android:text="@string/usuario_prueba" android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

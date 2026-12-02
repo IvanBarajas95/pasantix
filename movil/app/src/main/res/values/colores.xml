@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paleta de Pasantix: azul marino, cian y dorado (igual que la versión web) -->
+<resources>
+    <color name="fondo">#050F2E</color>
+    <color name="fondo_2">#0A1D4F</color>
+    <color name="panel">#0B1F55</color>
+    <color name="borde">#5554D6F0</color>
+    <color name="cian">#3FD8F2</color>
+    <color name="oro">#F1C45E</color>
+    <color name="oro_oscuro">#C8932C</color>
+    <color name="verde">#4FD58E</color>
+    <color name="rojo">#FF6B6B</color>
+    <color name="ambar">#FFC857</color>
+    <color name="texto">#EAF2FF</color>
+    <color name="tenue">#9FB3D9</color>
+    <color name="fondo_campo">#0E2766</color>
+</resources>
