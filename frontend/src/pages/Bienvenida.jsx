@@ -11,6 +11,7 @@ import Logo from '../components/Logo';
 import IlustracionBienvenida from '../components/IlustracionBienvenida';
 import TarjetaOferta from '../components/TarjetaOferta';
 import Alerta from '../components/Alerta';
+import { rutaPanelPorRol } from '../utils/rutasPorRol';
 
 const PASOS = [
   { titulo: 'Crea tu perfil', texto: 'Regístrate como pasante con tu programa de formación y ciudad.' },
@@ -30,7 +31,7 @@ export default function Bienvenida() {
       .catch((errorApi) => setError(errorApi.message));
   }, []);
 
-  const rutaPanel = usuario?.rol === 'APRENDIZ' ? '/mi-panel' : '/panel-empresa';
+  const rutaPanel = rutaPanelPorRol(usuario?.rol);
 
   return (
     <>

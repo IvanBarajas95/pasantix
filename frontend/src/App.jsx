@@ -14,6 +14,7 @@ import RecuperarContrasena from './pages/RecuperarContrasena';
 import PanelAprendiz from './pages/PanelAprendiz';
 import PanelEmpresa from './pages/PanelEmpresa';
 import MisPostulaciones from './pages/MisPostulaciones';
+import PanelAdministrador from './pages/PanelAdministrador';
 import NoEncontrada from './pages/NoEncontrada';
 
 export default function App() {
@@ -35,6 +36,9 @@ export default function App() {
           } />
           <Route path="/panel-empresa" element={
             <RutaProtegida roles={['EMPRESA', 'ADMIN']}><PanelEmpresa /></RutaProtegida>
+          } />
+          <Route path="/panel-admin" element={
+            <RutaProtegida roles={['ADMIN']}><PanelAdministrador /></RutaProtegida>
           } />
           <Route path="*" element={<NoEncontrada />} />
         </Routes>

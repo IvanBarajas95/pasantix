@@ -253,3 +253,11 @@ tr:hover td { background: rgba(63, 216, 242, .04); }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+/* ---------- GA8: gráfico de barras del panel del administrador ---------- */
+.grafico-barras { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.grafico-barras li { display: grid; grid-template-columns: 110px minmax(0, 1fr) 36px; gap: 10px; align-items: center; }
+.grafico-etiqueta { color: var(--tenue); font-size: .88rem; }
+.grafico-pista { height: 12px; border-radius: 99px; background: rgba(255, 255, 255, .08); overflow: hidden; }
+.grafico-relleno { display: block; height: 100%; border-radius: 99px; min-width: 4px; }
+.grafico-valor { text-align: right; }

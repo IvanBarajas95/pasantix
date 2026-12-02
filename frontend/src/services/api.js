@@ -2,7 +2,9 @@
  * Archivo   : api.js
  * Propósito : Centralizar las llamadas HTTP (fetch) a la API de Pasantix.
  */
-const URL_BASE = import.meta.env.VITE_API_URL || 'http://localhost:3000/api';
+// En desarrollo se usa .env.development (http://localhost:3000/api).
+// En producción (.env.production) es relativa: '/api', porque la API sirve el frontend.
+const URL_BASE = import.meta.env.VITE_API_URL || '/api';
 
 /**
  * Hace una petición a la API y devuelve el JSON de respuesta.
@@ -51,5 +53,13 @@ export const api = {
     peticion('/postulaciones', { metodo: 'POST', cuerpo: { id_oferta: idOferta, comentario }, token }),
   cambiarEstadoPostulacion: (id, estado, token) =>
     peticion(`/postulaciones/${id}/estado`, { metodo: 'PATCH', cuerpo: { estado }, token }),
-  eliminarPostulacion: (id, token) => peticion(`/postulaciones/${id}`, { metodo: 'DELETE', token })
+  eliminarPostulacion: (id, token) => peticion(`/postulaciones/${id}`, { metodo: 'DELETE', token }),
+
+  // GA8 - Módulos integrados en el panel del administrador
+  obtenerEstadisticas: (token) => peticion('/estadisticas', { token }),
+  listarEmpresas: () => peticion('/empresas'),
+  listarAprendices: (token) => peticion('/aprendices', { token }),
+  verificarSalud: () => peticion('/salud')
 };
+
+export { peticion };

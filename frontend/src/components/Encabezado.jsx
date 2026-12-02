@@ -29,6 +29,7 @@ export default function Encabezado() {
         {usuario?.rol === 'APRENDIZ' && <NavLink to="/mi-panel">Mi panel</NavLink>}
         {usuario?.rol === 'APRENDIZ' && <NavLink to="/mis-postulaciones">Mis postulaciones</NavLink>}
         {(usuario?.rol === 'EMPRESA' || usuario?.rol === 'ADMIN') && <NavLink to="/panel-empresa">Panel de empresa</NavLink>}
+        {usuario?.rol === 'ADMIN' && <NavLink to="/panel-admin">Administración</NavLink>}
         {estaAutenticado ? (
           <>
             <span className="chip-usuario">

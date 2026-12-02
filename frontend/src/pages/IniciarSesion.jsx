@@ -8,6 +8,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useAutenticacion } from '../context/AutenticacionContexto';
 import { useFormulario } from '../hooks/useFormulario';
 import Alerta from '../components/Alerta';
+import { rutaPanelPorRol } from '../utils/rutasPorRol';
 import Logo from '../components/Logo';
 import CampoFormulario from '../components/CampoFormulario';
 import CampoContrasena from '../components/CampoContrasena';
@@ -29,7 +30,7 @@ export default function IniciarSesion() {
     setEnviando(true);
     try {
       const usuario = await iniciarSesion(valores.correo, valores.contrasena, recordar);
-      navegar(usuario.rol === 'APRENDIZ' ? '/mi-panel' : '/panel-empresa');
+      navegar(rutaPanelPorRol(usuario.rol));
     } catch (errorApi) {
       setError(errorApi.message);
     } finally {
